@@ -16,10 +16,7 @@ const projects = (await getCollection('projects'))
     .sort((a, b) => a.data.order - b.data.order);
 ---
 
-<BaseLayout
-    title="Kyle Avrett"
-    description="Hands-On CTO / Head of Engineering"
->
+<BaseLayout title="Kyle Avrett" description="Hands-On CTO">
     <section class="space-y-14">
         <OverviewCard
             link="mailto:kyle@kyleavrett.com"
@@ -30,7 +27,7 @@ const projects = (await getCollection('projects'))
             <h1 class="text-4xl font-bold tracking-tight text-black">
                 Hi, I’m Kyle
             </h1>
-            <p>I’m a Hands-On CTO / Head of Engineering</p>
+            <p>I’m a Hands-On CTO</p>
             <p>
                 I’ve spent 13 years building software and 7 years leading
                 engineering teams across SaaS, cloud infrastructure, healthcare,

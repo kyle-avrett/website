@@ -8,7 +8,7 @@ export const GET: APIRoute = async (context) => {
     return rss({
         title: "Kyle Avrett's Blog",
         description:
-            'Software, product, and engineering leadership posts by Kyle Avrett',
+            'Software Product and Engineering Leadership Posts by Kyle Avrett',
         site: context.site!,
         items: posts
             .filter((post) => !post.data.draft)

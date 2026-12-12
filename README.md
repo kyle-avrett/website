@@ -39,7 +39,7 @@ API environment:
 ```sh
 APP_NAME=api
 BASE_URL=http://localhost:8000
-CORS_ORIGINS=https://kyleavrett.com,http://localhost:4321
+CORS_ORIGINS=http://localhost:4321
 LISTMONK_URL=http://localhost:9000
 LISTMONK_USER=
 LISTMONK_PASS=
@@ -52,6 +52,7 @@ WEBHOOK_URLS=
 WEBHOOK_SECRET=
 POSTGRES_DB=
 POSTGRES_HOST=
+POSTGRES_PORT=
 POSTGRES_USER=
 POSTGRES_PASSWORD=
 ```
