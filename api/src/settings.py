@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     # database
     POSTGRES_DB: str = ""
     POSTGRES_HOST: str = ""
-    POSTGRES_PORT: str = ""
+    POSTGRES_PORT: int = 5432
     POSTGRES_USER: str = ""
     POSTGRES_PASSWORD: str = ""
 
