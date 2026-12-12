@@ -12,6 +12,9 @@ cp api/.env.example api/.env
 just dev
 ```
 
+- **Frontend**: http://localhost:4321/
+- **API**: http://localhost:8000/docs
+
 ## Tech Stack
 
 - **Frontend**: Astro, MDX, Tailwind CSS, Cloudflare, Astro Icon, Pagefind, RSS, sitemap, robots.txt, Astro SEO, `llms.txt`
